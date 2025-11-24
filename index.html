@@ -2,129 +2,144 @@
 <html lang="es">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <link rel="stylesheet" href="style.css?v=1.1">
-
-  <meta http-equiv='cache-control' content='no-cache'>
-  <meta http-equiv='expires' content='0'>
-  <meta http-equiv='pragma' content='no-cache'>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alba Marqués - Ingeniera Robótica</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
 </head>
 
 <body>
-
-  <!-- HEADER -->
   <header>
-    <a href="#" class="logo">Portfolio</a>
+    <h1>Alba Marqués</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">SOBRE MÍ</a></li>
+        <li><a href="#projects">PROYECTOS</a></li>
+        <li><a href="#contact">CONTACTO</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <!-- BANNER -->
-  <section class="banner">
-    <div class="text-banner">
-      <h2>Alba Marqués</h2>
-      <h3><br>Ingeniera Robótica</h3>
-    </div>
-  </section>
+  <main>
+    <section id="main">
+      <div>
+        <h1>Ingeniera Robótica:</h1>
+        <h2>Diseñando el Futuro, Hoy.</h2>
+      </div>
+    </section>
 
-  <!-- IMAGE -->
-  <div class="img">
-    <img src="images/mano-robotica.png">
-  </div>
+    <section id="about">
+      <img src="images/about-image.png" alt="Close-up de una mano humana y una mano robótica tocandose." />
+      <div id="about-desc">
+        <div id="logo">
+          <h3>SOBRE MÍ</h3>
+          <img src="images/user-solid-full.svg" alt="User logo" />
+        </div>
 
-  <!-- ABOUT ME -->
-  <section class="about">
-    <div class="heading">
-      <h2>Sobre mí</h2>
-    </div>
-    <div class="content">
-      <div class="contentbox">
-        <p>Soy graduada en Ingeniería Electrónica, Robótica y Mecatrónica.
-          <br>Desde noviembre de 2023, también soy de estudiante en la escuela 42Málaga de la Fundación Telefónica.
-          <br>
-          <br>Actualmente estoy desarrollándome en los ámbitos de robótica y automatización:
-        <ul>
-          <li>Estudiando C/C++ y otros lenguajes de programación en 42Málaga.</li>
-          <li>Desarrollando mini proyectos de robótica móvil con ROS.</li>
-          <li>Realizando cursos para profundizar en el aprendizaje de Machine Learning e IA.</li>
-          <li>Obteniendo certificaciones que demuestren y validen mis conocimientos.</li>
-        </ul>
+        <h4>ALBA MARQUÉS</h4>
+        <p>
+          Soy una <strong>Ingeniera</strong> especializada en Electrónica,
+          Robótica y Mecatrónica, apasionada por la innovación y la
+          tecnología.
+        </p>
+        <p>
+          Actualmente, amplio mis conocimientos en programación de alto nivel,
+          Inteligencia Artificial y Machine Learning. Soy estudiante en
+          <strong>42 Málaga</strong> (Fundación Telefónica) desde Septiembre
+          de 2023.
+        </p>
+        <p>
+          Estoy lista para aplicar mis conocimientos y mi energía en proyectos
+          innovadores que definan el mañana.
+        </p>
+        <button onclick='location.href="#projects"'>PROYECTOS</button>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div id="banner">
+        <p>
+          De la idea a la innovación: Un vistazo a mis proyectos más
+          recientes.
         </p>
       </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section class="links">
-    <div class="heading">
-      <h2>PROYECTOS</h2>
-    </div>
-    <div class="project">
-      <a href="https://www.notion.so/Campus-42-22c2f35cbeb180a193c6d434c89127e3?source=copy_link" target="_blank" class="projectbox cluster project-link">
-        <div class="black">
-          <h2>42 Málaga</h2>
-          <p>Proyectos de 42 F.Telefónica</p>
+      <div id="project-cards">
+        <div>
+          <a href="https://www.notion.so/Campus-42-22c2f35cbeb180a193c6d434c89127e3" id="malaga42">
+            <span>42 MÁLAGA</span>
+          </a>
         </div>
-      </a>
-      <a href="https://github.com/AMarqs/robotics" target="_blank" class="projectbox uma project-link">
-        <div class="gray">
-          <h2>Robótica</h2>
-          <p>Proyectos de Robótica</p>
+        <div>
+          <a href="https://github.com/AMarqs/robotics" id="robotica">
+            <span>ROBÓTICA</span>
+          </a>
         </div>
-      </a>
-      <a href="https://github.com/AMarqs/robotics" target="_blank" class="projectbox ia project-link">
-        <div class="blue">
-          <h2>ML / AI</h2>
-          <p>Cursos de IA y Machine Learning</p>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <!-- INFORMACION DE CONTACTO -->
-  <section class="contact">
-    <div class="heading white">
-      <h2>INFORMACIÓN DE CONTACTO</h2>
-    </div>
-    <div class="contactinfo">
-      <div class="box">
-        <div class="text">
-          <h3>Correo electrónico</h3>
-          <a href="mailto:albamarquesr@gmail.com" target="_blank" class="email">
-            <p>albamarquesr@gmail.com</p>
+        <div>
+          <a href="https://github.com/AMarqs/robotics" id="ml-ai">
+            <span>ML/AI</span>
           </a>
         </div>
       </div>
-      <div class="box">
-        <div class="text">
-          <h3>LinkedIn</h3>
-          <a href="https://www.linkedin.com/in/alba-marqués-reca" target="_blank" class="email">
-            <p>Alba Marqués</p>
-          </a>
+    </section>
+
+    <section id="contact">
+      <div id="banner2">
+        <p>¿Quieres que trabajemos juntos?</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-text">
+          <h3>CONTACTO</h3>
+
+          <p>
+            Estoy siempre abierta a nuevas oportunidades, colaboraciones o
+            simplemente a conectar.<br> <strong>No dudes en contactarme.</strong>
+          </p>
+
+          <ul>
+            <li>
+              <strong>Correo electrónico:</strong>
+              <a href="mailto:albamarquesr@gmail.com">albamarquesr@gmail.com</a>
+            </li>
+            <li>
+              <strong>LinkedIn:</strong>
+              <a href="https://linkedin.com/in/AlbaMarques">linkedin.com/in/AlbaMarques</a>
+            </li>
+            <li>
+              <strong>GitHub:</strong>
+              <a href="https://github.com/AMarqs">github.com/AMarqs</a>
+            </li>
+          </ul>
+
+          <p>¡Espero tu mensaje!</p>
+
+          <div class="social-icons">
+            <a href="https://linkedin.com/in/AlbaMarques" target="_blank" rel="noopener noreferrer">
+              <img src="images/square-linkedin-brands-solid-full.svg" alt="LinkedIn" />
+            </a>
+
+            <a href="https://github.com/AMarqs" target="_blank" rel="noopener noreferrer">
+              <img src="images/square-github-brands-solid-full.svg" alt="GitHub" />
+            </a>
+          </div>
+
+        </div>
+
+
+        <div class="contact-image">
+          <img src="images/contact-image.png" alt="Un pequeño robot con un cuerpo redondeado y una antena." />
         </div>
       </div>
-      <div class="box">
-        <div class="text">
-          <h3>GitHub</h3>
-          <a href="https://github.com/AMarqs" target="_blank" class="email">
-            <p>AMarqs</p>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SCROLL -->
-  <script type="text/javascript">  window.addEventListener('scroll', function () {
-      var header = document.querySelector('header');
-      header.classList.toggle('sticky', window.scrollY > 0);
-    });
-
-    function toggleMenu() {
-      var menutoggle = document.querySelector('.toggle');
-      var menu = document.querySelector('.menu');
-      menutoggle.classList.toggle('active');
-      menu.classList.toggle('active')
-    }
-  </script>
+    <footer>
+      <p>All rights reserved © Copyright | Made with ♡ by saraleiteyxz</p>
+    </footer>
 </body>
+
+</html>

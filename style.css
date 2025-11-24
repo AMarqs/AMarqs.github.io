@@ -1,320 +1,290 @@
-@import url('https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800,900&display=swap');
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Poppins', sans-serif;
-  scroll-behavior: smooth;
 }
-section {
-  padding: 100px;
+
+html {
+  font-family: "Montserrat", sans-serif;
 }
-a {
+
+body {
+  background: linear-gradient(
+      rgba(212, 163, 115, 0.55),
+      rgba(212, 163, 115, 0.55)
+    ),
+    url(images/header-image.png) no-repeat top center;
+  background-size: contain;
+}
+
+/* Nav: */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 50px;
+  clip-path: polygon(100% 0, 100% 100%, 50% 80%, 0 100%, 0 0);
+  background-color: #fefae0;
+}
+
+header h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+nav a:hover {
+  color: #d4a373;
+}
+
+/* Main section: */
+#main {
+  height: 105vh;
+  background-size: cover;
+  text-align: center;
+  color: #fefae0;
+  font-size: 3rem;
+  font-weight: 900;
+  text-shadow: 4px 4px 6px rgba(0, 0, 0, 0.25);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* About me: */
+
+#about {
+  display: flex;
+  background-color: #ccd5ae;
+}
+
+#logo {
+  display: flex;
+  margin: 10px;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  padding-bottom: 20px;
+}
+
+#logo img {
+  height: 2.5rem;
+}
+
+#about-desc {
+  padding: 5.5rem;
+  font-size: 1.2rem;
+}
+
+#about h4 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  padding-bottom: 2rem;
+}
+
+#about p {
+  font-weight: 500;
+  padding: 10px 0px;
+}
+
+#about button {
+  background-color: #fefae0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  padding: 15px 30px;
+  margin-top: 2rem;
+  border: none;
+  border-radius: 50px;
+}
+
+#about button:hover {
+  background-color: #d4a373;
+  color: #fefae0;
   cursor: pointer;
 }
 
-/* ------ */
-/* HEADER */
-/* ------ */
-
-header.sticky {
-  background: #ffffff;
-  padding: 20px 100px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
-}
-header {
-  background: #dbb192;
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  padding: 40px 100px; 
-  z-index: 1000;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  transition: 0.6s ease;
-}
-header.sticky .logo {
-  color: #000000;
-}
-header .logo {
-  color: #000000;
-  font-size: 24px;
-  text-transform: uppercase;
-  text-decoration: none;
-  font-weight: 700;  
-}
-header ul {
-  position: relative;
-  display : flex;  
-}
-header ul li {
-  position: relative;
-  list-style: none;
-}
-
-/* ------ */
-/* BANNER */
-/* ------ */
-
-.banner {
-  position: relative;
-  height: 100%;
-  width: 100%;
-  background-color: #dbb192;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-direction: column;
-  object-fit: cover;
-  margin-bottom: 30px;
-}
-.text-banner {
+/* Banner: */
+#banner {
   text-align: center;
-  padding: 20px;
-}
-.banner .text-banner h2 {
-  font-size: 30px;
+  padding: 50px;
+  background-color: #fefae0;
   font-weight: 700;
-  color: #000000;
-}
-.banner .text-banner h3 {
-  font-size: 20px;
-  font-weight: 500;
-  color: #000000;
+  font-size: 1.3rem;
 }
 
-/* ----- */
-/* IMAGE */
-/* ----- */
+/* Project: */
+#projects {
+  text-align: center;
+  font-weight: 700;
+}
 
-img {
-  max-width: 100%;
+#project-cards {
   display: flex;
+}
+
+#project-cards > div {
+  flex: 1;
+}
+
+#project-cards > div > a {
+  display: flex;
+  height: 500px;
   align-items: center;
   justify-content: center;
-  margin: 0 auto;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bolder;
+  text-shadow: 4px 4px 6px rgba(0, 0, 0, 0.25);
+  position: relative;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  border: none;
+  overflow: hidden;
+  text-decoration: none;
+  cursor: pointer;
 }
 
-/* ------------ */
-/* WHITE HEADER */
-/* ------------ */
-
-.heading.white {
-  color: #fff;
+#malaga42 {
+  background-image: url(images/42-image.png);
 }
-.heading {
-  width: 100%;
+
+#robotica {
+  background-image: url(images/robotica-image.png);
+}
+
+#ml-ai {
+  background-image: url(images/ml-ai-image.png);
+}
+
+#malaga42::before,
+#robotica::before,
+#ml-ai::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(212, 163, 115, 0.4);
+}
+
+#malaga42:hover::before,
+#robotica:hover::before,
+#ml-ai:hover::before {
+  background-color: rgba(212, 163, 115, 0.7);
+}
+
+/* Text above overlay: */
+#malaga42 span,
+#robotica span,
+#ml-ai span {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 900px) {
+  #project-cards {
+    flex-direction: column;
+  }
+
+  #project-cards > div > a {
+    height: 300px;
+  }
+}
+
+/* Contact: */
+#banner2 {
   text-align: center;
-  margin-bottom: 30px;
-  color: #111;
-}
-.heading h2 {
-  font-weight: 600;
-  font-size: 30px;
+  padding: 50px;
+  background-color: #fefae0;
+  font-weight: 700;
+  font-size: 1.3rem;
+  clip-path: polygon(0 0, 100% 0, 100% 70%, 0% 100%);
+  margin-bottom: 40px;
 }
 
-/* -------- */
-/* ABOUT ME */
-/* -------- */
+#contact {
+  background: #ccd5ae;
+}
 
-.content {
+.contact-wrapper {
   display: flex;
-  flex-direction: row;
-  justify-content: space-around;
+  padding: 50px 50px;
+  justify-content: space-between;
   align-items: center;
+  gap: 40px;
+  margin: auto;
+  flex-wrap: wrap;
 }
-.contentbox {
-  padding-right: 30px;
+
+.contact-text {
+  flex: 1;
+  min-width: 300px;
 }
-.contentbox h3 {
-  font-size: 24px;
+
+.contact-text h3 {
+  letter-spacing: 2px;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+.contact-text p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.contact-text ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.contact-text li {
   margin-bottom: 10px;
 }
-.contentbox li {
-  margin-left: 20px;
-  flex-wrap: wrap;
-  justify-content: center;
-}
 
-/* -------- */
-/* PROJECTS */
-/* -------- */
-
-.links {
-  background: #dbb192;
-  flex-direction: column;
-}
-.project {
-  display: flex;
-  align-items: center;
-  justify-content: space-around;
-  flex-direction: initial;
-}
-.project .projectbox {
-  padding: 50px 20px 20px 20px;
-  color: #fff;
-  width: 340px;
-  height: 340px;
-  margin: 20px;
-  text-align: center;
-  transition: 0.5s ease;
-  align-items: center;
-  justify-content: space-between;
-}
-.project .projectbox .black {
-  margin-top: 90px;
-  background-color: #00000086;
-  border: #dbb192 1px solid;
-  text-align: center;
-}
-.project .projectbox .gray {
-  margin-top: 90px;
-  background-color: #44444486;
-  border: #dbb192 1px solid;
-  text-align: center;
-}
-.project .projectbox .blue {
-  margin-top: 90px;
-  background-color: #0f66b786;
-  border: #dbb192 1px solid;
-  text-align: center;
-}
-.project .projectbox h2 {
-  font-size: 20px;
-  font-weight: 600;
-}
-.projects .projectbox p {
-  font-size: 15px;
-}
-.project-link {
-  text-decoration: none;
-  color: inherit;
-}
-
-/* -------------- */
-/* PROJECT IMAGES */
-/* -------------- */
-
-.cluster {
-  background-image: url('https://www.fundaciontelefonica.com/wp-content/uploads/2022/01/Cluster_42-image-2560x1410-1.jpg');
-  background-size: cover;
-  transition: 0.5s ease;
-}
-.uma {
-  background-color: black;
-  background-image: url('images/uma_racecar.png');
-  background-position: center;
-  background-size: cover;
-}
-.ia {
-  background-image: url('https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg');
-  background-position: center;
-  background-size: cover;
-}
-
-/* ------- */
-/* CONTACT */
-/* ------- */
-
-.contact {
-  background: #111;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-around;
-  align-items: center;
-}
-.contactinfo {
-  position: relative;
-  display: flex;
-  justify-content: space-around;
-  flex-direction: column;
-  align-items: center;
-}
-.contactinfo .box {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  text-align: center;
-}
-.contactinfo .box .text {
-  display: flex;
-  flex-direction: column;
-  font-weight: 300;
-  font-size: 16px;
-  color: #fff;
-}
-.contactinfo .box .text h3 {
-  font-weight: 500;
-  color: #2196f3;
-  margin-bottom: 0;
-}
-.email {
+.contact-text a {
+  color: #003366;
   text-decoration: underline;
-  color: #fff;
 }
 
-/* ------------- */
-/*Responsive part*/
-/* ------------- */
+.social-icons img {
+  width: 45px;
+  margin-left: 5px;
+}
 
-@media (max-width: 991px) {
-  header, header.sticky {
-    /* padding: 20px 50px; */
-    z-index: 10;
+.contact-image img {
+  width: 260px;
+  border-radius: 20px;
+}
+
+@media (max-width: 800px) {
+  .contact-wrapper {
+    text-align: center;
   }
-  header ul li {
-    color: #111;
-    margin: 10px;
-    font-size: 24px;
-  }
-  section {
-    padding: 100px 50px;
-  }
-  .banner {
-    padding: 150px 50px;
-  }
-  .banner .text-banner h2 {
-    font-size: 1.5em;
-  }
-  .banner .text-banner h3 {
-    font-size: 1em;
-  }
-  .heading h2 {
-    font-weight: 600;
-    font-size: 24px;
-  }
-  .contentbox h3 {
-    font-size: 20px;
-  }
-  .content {
-    flex-direction: column;
-  }
-  .img {
+
+  .contact-image {
     margin-top: 20px;
   }
-  .links .project {
-    display: flex;
-    flex-direction: column;
-  }
-  .links .project .projectbox {
-    align-items: center;
-  }
-  .contactinfo {
-    margin: 20px 0;
-  }
 }
-@media (max-width: 600px){
-  header,
-  header.sticky {
-    padding: 20px 50px;
-  }
-  .banner {
-    padding: 150px 50px 100px;
-  }
-  section {
-    padding: 100px 20px;
-  }
+
+/* Footer: */
+footer {
+  text-align: center;
+  padding: 50px;
+  background-color: #d4a373;
+  font-weight: 700;
+  font-size: 1.3rem;
 }
